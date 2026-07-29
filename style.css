@@ -1,0 +1,209 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Yu Gothic",sans-serif;
+background:#f5f7fa;
+color:#333;
+line-height:1.8;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+header{
+background:#005bac;
+color:#fff;
+padding:15px 0;
+}
+
+.header-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:60px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:500px;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:#fff;
+text-align:center;
+background:rgba(0,0,0,.45);
+padding:30px;
+}
+
+.hero-text h2{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.about-flex{
+display:flex;
+gap:40px;
+align-items:center;
+margin-top:20px;
+}
+
+.about-flex img{
+width:45%;
+border-radius:10px;
+}
+
+.card-area{
+display:flex;
+gap:30px;
+margin-top:25px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+flex:1;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:15px;
+}
+
+th{
+background:#005bac;
+color:#fff;
+width:25%;
+}
+
+section{
+margin:70px 0;
+}
+
+.button{
+display:inline-block;
+background:#005bac;
+color:#fff;
+padding:15px 35px;
+text-decoration:none;
+border-radius:5px;
+margin-top:25px;
+}
+
+footer{
+background:#003b70;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+
+.page-title{
+position:relative;
+}
+
+.page-title img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.page-title h2{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:50px;
+color:#fff;
+}
+
+@media(max-width:600px){
+
+.header-inner{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+gap:15px;
+}
+
+.hero img{
+height:250px;
+}
+
+.hero-text h2{
+font-size:32px;
+}
+
+.about-flex{
+flex-direction:column;
+}
+
+.about-flex img{
+width:100%;
+}
+
+.card-area{
+flex-direction:column;
+}
+
+.page-title img{
+height:220px;
+}
+
+.page-title h2{
+font-size:34px;
+}
+
+}
